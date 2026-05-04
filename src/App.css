@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #34373b;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin: 20px 0;
+  color: #6caecc;
+}
+
+/* Grid container */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  /* flex-direction: column; */
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Content */
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #222;
+}
+
+/* Category badge */
+.category {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 12px;
+  background: #e91e63;
+  color: white;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+/* Instructions (trimmed) */
+.instructions {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+}
